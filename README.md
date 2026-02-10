@@ -1,8 +1,8 @@
-Service Job Tracker (Serverless)
+## Service Job Tracker (Serverless)
 
 This project is a serverless backend designed to help small service-based businesses (e.g., painting and lawn care) track jobs and store before/after photos in a centralized, secure, and low-cost way.
 
-Problem
+## Problem
 
 Small service businesses often manage jobs using:
 
@@ -24,7 +24,7 @@ No audit trail of completed work
 
 Operational knowledge tied to individuals
 
-Solution
+## Solution
 
 A lightweight, serverless API that:
 
@@ -40,7 +40,7 @@ Requires no server management
 
 The system intentionally stores only non-sensitive operational data.
 
-Key Features
+## Key Features
 
 Job creation and status tracking
 
@@ -54,7 +54,7 @@ Centralized audit-friendly timestamps
 
 Serverless, pay-per-use architecture
 
-Architecture Overview
+## Architecture Overview
 
 HTTP API
 
@@ -72,7 +72,7 @@ Budget alerts and teardown controls
 
 No always-on servers are used.
 
-Security & Cost Philosophy
+## Security & Cost Philosophy
 
 Least-privilege access enforced at the API level
 
@@ -86,7 +86,7 @@ Easy teardown and rollback
 
 Security and cost are treated as first-class design constraints.
 
-Project Structure
+## Project Structure
 .
 ├── README.md
 ├── docs/
@@ -101,7 +101,7 @@ Project Structure
 └── app/
     └── (serverless handlers)
 
-Status
+## Status
 
 Planning and design complete
 
