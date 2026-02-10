@@ -1,0 +1,7 @@
+Small service-based businesses such as painting and lawn care companies often rely on informal tools—text messages, phone calls, and personal mobile devices—to manage jobs, pricing, and work evidence. While this approach works at very small scale, it introduces operational and data risks as the business grows.
+
+Job details, pricing agreements, and before/after photos are frequently scattered across personal phones and message threads. There is no centralized system of record, no consistent backup strategy, and limited ability to audit past work. If a device is lost or damaged, critical business information may be permanently lost. Disputes with customers are also harder to resolve without a reliable history of job details and visual proof of completed work.
+
+Additionally, these businesses often operate with tight margins and limited technical resources. Any solution must be simple, inexpensive to operate, and require minimal ongoing maintenance. Traditional server-based systems are costly, difficult to manage, and unnecessary for low-volume, bursty workloads.
+
+This project addresses these challenges by designing a lightweight, serverless backend that centralizes job records and work photos while minimizing operational overhead and cost. The system is intentionally scoped to store only non-sensitive operational data and enforces strict access controls to reduce risk. The goal is to provide a practical, maintainable solution that improves reliability and organization without overengineering.
