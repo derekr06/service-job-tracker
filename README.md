@@ -87,19 +87,20 @@ Easy teardown and rollback
 Security and cost are treated as first-class design constraints.
 
 ## Project Structure
+
+```text
 .
-├── README.md
-├── docs/
-│   ├── problem-statement.md
-│   ├── requirements.md
-│   ├── data-model.md
-│   ├── api-spec.md
-│   ├── iam-model.md
-│   ├── threat-model.md
-│   ├── migration-plan.md
-│   └── cost-guardrails.md
-└── app/
-    └── (serverless handlers)
+├── docs/                   # System design & architecture documentation
+│   ├── api-spec.md         # API definitions and endpoints
+│   ├── cost-guardrails.md  # Cloud budget and scaling limits
+│   ├── data-model.md       # Database schemas and ERDs
+│   ├── iam-model.md        # Identity and Access Management policy
+│   ├── migration-plan.md   # Deployment and data migration strategy
+│   ├── problem-statement.md# Project goals and context
+│   ├── requirements.md     # Functional and non-functional requirements
+│   └── threat-model.md     # Security analysis and risk mitigation
+├── app/                    # Source code for serverless handlers
+└── README.md               # Project overview
 
 ## Status
 
